@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Bits and Pizzas</string>
+    <string name="order_pizza">Order Pizza</string>
+    <string name="choose_pizza">Choose your pizza:</string>
+    <string name="pizza_diavolo">Diavolo</string>
+    <string name="pizza_funghi">Funghi</string>
+    <string name="toppings">Toppings:</string>
+    <string name="topping_cheese">Extra Cheese</string>
+    <string name="topping_olives">Olives</string>
+    <string name="topping_mushrooms">Mushrooms</string>
+    <string name="no_pizza_selected">Please select a pizza</string>
+    <string name="order_button_desc">Complete Order</string>
+</resources>
